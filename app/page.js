@@ -158,7 +158,7 @@ const Home = () => {
               }}
               id='title-1'
             >
-              IT Support Specialist
+              Support Engineer
             </h1>
             <h1
               style={{
@@ -169,7 +169,7 @@ const Home = () => {
               }}
               id='title-2'
             >
-              Technical Troubleshooting
+              Full-Stack Web Developer
             </h1>
             <h1
               style={{ color: 'black', fontWeight: 'bold', fontSize: titleFontSize }}
@@ -206,21 +206,21 @@ const Home = () => {
 
                 <Card.Text>
                   <span className='aboutText2'>
-                    {"I'm an IT Support Specialist with a hands-on technical background in hardware, networking, and software development. I diagnose and resolve issues across Windows, macOS, and Linux, and I build the tools that make systems easier to manage."} 
+                    {"I'm a Support Engineer and Full-Stack Developer who troubleshoots hardware, networking and software issues across Windows, macOS and Linux, and builds tools that make systems easier to manage."} 
                     <br />
                     <br />
-                    {"My development work includes a full-stack e-commerce site built with the MERN stack, featuring secure authentication and third-party payment integration. I also build microcontroller-based IoT automation, including a smart AC and balcony system using Arduino Cloud and Alexa. I work in Python, C++, and C#."} 
+                    {"My work includes a MERN e-commerce site with secure authentication and third-party payments, and an IoT system that automates my AC and balcony using Arduino Cloud and Alexa. I also work in Python, C++ and C#."} 
                     <br />
                     <br />
-                    {"Explore my projects below, or visit my"}{' '}
+                    {"Explore my projects below or on"}{' '}
                     <a
                       target='_blank'
                       href='https://github.com/astra-media'
                       className='highlights'
                     >
-                      {"GitHub"}
+                      {"GitHub."}
                     </a>{' '}
-                    {"for more examples. If you'd like to discuss opportunities, reach out to me at"}{' '}
+                    {"To discuss opportunities, reach me at"}{' '}
                     <a
                       href={`mailto: contact@nikastra.com`}
                       className='highlights'
